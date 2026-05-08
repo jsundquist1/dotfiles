@@ -1,0 +1,18 @@
+# Navigation
+alias ..="cd .."
+alias ...="cd ../.."
+alias ~="cd ~"
+
+# List
+alias ls="ls -G"
+alias ll="ls -lAh"
+alias la="ls -A"
+
+# Git shortcuts
+alias gs="git status"
+alias gd="git diff"
+alias gl="git log --oneline --graph --decorate"
+
+# Misc
+alias reload="source ~/.zshrc"
+alias dotfiles="cd ~/dotfiles"

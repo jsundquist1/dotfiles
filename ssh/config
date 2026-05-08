@@ -1,0 +1,7 @@
+Include ~/.colima/ssh_config
+
+Host github.factset.com
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_ed25519
+

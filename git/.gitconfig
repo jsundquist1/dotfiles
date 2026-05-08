@@ -1,0 +1,25 @@
+[user]
+	name = Jonathan Sundquist
+	email = jonathan.sundquist@factset.com
+
+[core]
+	excludesfile = ~/.gitignore_global
+	editor = vim
+	autocrlf = input
+
+[pull]
+	rebase = false
+
+[push]
+	default = current
+
+[init]
+	defaultBranch = main
+
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	lg = log --oneline --graph --decorate --all
+	undo = reset --soft HEAD~1
+	aliases = config --get-regexp alias

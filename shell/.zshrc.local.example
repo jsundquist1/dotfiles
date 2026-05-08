@@ -1,0 +1,8 @@
+# Copy this file to ~/.zshrc.local and fill in real values.
+# This file is NOT tracked in git — it holds secrets and machine-specific settings.
+
+# SonarQube token (get from https://sonarqube.factset.com/account/security)
+export SONAR_TOKEN=your_token_here
+
+# AWS profile (optional — set if you use a non-default profile)
+# export AWS_PROFILE=your_profile_here
