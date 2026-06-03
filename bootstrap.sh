@@ -22,6 +22,14 @@ else
     brew update
 fi
 
+# Trust third-party taps so brew bundle runs non-interactively
+echo ""
+echo "==> Trusting third-party taps..."
+brew tap --repair 2>/dev/null || true
+for tap in elastic/tap factset-io/brew hashicorp/tap public-cloud/awslogin-cli; do
+    brew trust "$tap" 2>/dev/null || true
+done
+
 # Install all packages from Brewfile
 echo ""
 echo "==> Installing packages from Brewfile..."

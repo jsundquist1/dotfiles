@@ -6,3 +6,5 @@ export SONAR_TOKEN=your_token_here
 
 # AWS profile (optional — set if you use a non-default profile)
 # export AWS_PROFILE=your_profile_here
+
+export JIRA_PAT="your-personal-access-token-here"
