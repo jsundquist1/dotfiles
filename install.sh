@@ -41,6 +41,9 @@ symlink "$DOTFILES_DIR/ssh/config"              "$HOME/.ssh/config"
 # Apps
 symlink "$DOTFILES_DIR/config/gh/config.yml"   "$HOME/.config/gh/config.yml"
 
+# VSCode
+symlink "$DOTFILES_DIR/vscode/settings.json"   "$HOME/Library/Application Support/Code/User/settings.json"
+
 # Git hooks directory (referenced in .gitconfig)
 mkdir -p "$HOME/.git-hooks"
 

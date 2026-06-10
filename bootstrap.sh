@@ -35,6 +35,12 @@ echo ""
 echo "==> Installing packages from Brewfile..."
 brew bundle --file="$DOTFILES_DIR/Brewfile"
 
+# Install VSCode extensions
+if command -v code &>/dev/null; then
+    echo ""
+    "$DOTFILES_DIR/vscode/install-extensions.sh"
+fi
+
 # Install Oh My Zsh if not present
 if [[ ! -d "$HOME/.oh-my-zsh" ]]; then
     echo ""
